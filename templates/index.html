@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flask Computer Vision App</title>
+</head>
+<body>
+    <h2>Upload Image</h2>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="image" required>
+        <input type="submit" value="Upload">
+    </form>
+
+    {% if output_image %}
+        <h3>Processed Image:</h3>
+        <img src="{{ output_image }}" width="300">
+    {% endif %}
+
+</body>
+</html>
